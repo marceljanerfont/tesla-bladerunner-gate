@@ -10,22 +10,20 @@ Guía paso a paso y textos modelo para propietarios de **Tesla Model Y de propul
 
 ---
 
-## Resumen: qué hacer y en qué orden
+## Resumen
 
-No hace falta hacerlo todo. Empieza por lo **imprescindible**; lo demás suma, pero no es obligatorio.
+No hace falta hacerlo todo: **cada paso suma**. Haz los que puedas, en este orden.
 
-| Paso | Qué | Prioridad | Tiempo aprox. | Plantilla |
-|---|---|---|---|---|
-| 0 | Registrar tu caso en la plataforma de afectados | Recomendable | 2 min | – |
-| 1 | Hoja de reclamación en el centro Tesla | **Imprescindible** | 30 min (en persona) | [01 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.docx) |
-| 2 | Carta certificada a Tesla Motors Netherlands | Recomendable | 20 min + Correos | [02 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.docx) |
-| 3 | Reclamación ante Consumo (pasado 1 mes) | **Imprescindible** | 45 min | [03 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.docx) |
-| 4 | Aviso a la RDW (autoridad de homologación UE) | Opcional, suma fuerza | 10 min | [04 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_aviso_RDW_en.docx) |
-| 5 | Comunicación al Ministerio de Industria | Opcional, suma fuerza | 10 min | [05 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_comunicacion_ministerio_industria.docx) |
+| Paso | Qué | Tiempo aprox. | Plantilla |
+|---|---|---|---|
+| 0 | Registrar tu caso en la plataforma de afectados | 2 min | – |
+| 1 | Hoja de reclamación en el centro Tesla | 30 min (en persona) | [01 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.docx) |
+| 2 | Carta certificada a Tesla Motors Netherlands | 20 min + Correos | [02 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.docx) |
+| 3 | Reclamación ante Consumo | 45 min | [03 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.docx) |
+| 4 | Aviso a la RDW (autoridad de homologación UE) | 10 min | [04 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_aviso_RDW_en.docx) |
+| 5 | Comunicación al Ministerio de Industria | 10 min | [05 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_comunicacion_ministerio_industria.docx) |
 
-**Si solo vas a hacer dos cosas, que sean la 1 y la 3.** Son las que dan derecho a una mediación con Tesla.
-
-**¿Corre prisa?** La garantía legal de un coche nuevo es de **3 años desde la entrega**. Si tu coche se acerca a esa fecha, haz el **paso 1 cuanto antes**: deja por escrito que comunicaste el problema dentro de plazo.
+**¿Corre prisa?** La garantía legal de un coche nuevo es de **3 años desde la entrega**. Si tu coche se acerca a esa fecha, deja **por escrito** cuanto antes que comunicaste el problema (paso 1 o 2).
 
 ---
 
@@ -40,7 +38,7 @@ Probablemente sí, si tu coche cumple esto:
 
 **Lo que necesitas tener a mano:**
 
-- **Imprescindible:** factura de compra, VIN y matrícula, fecha de entrega.
+- **Básico:** factura de compra, VIN y matrícula, fecha de entrega.
 - **Útil:** número de pieza del pack (**P**, por ejemplo `1733002-D0-D`). Está en una etiqueta en los bajos del coche, junto al texto "HV BATTERY 400VDC BLADERUNNER". Si muchos tenemos el mismo número de pieza, refuerza que es un defecto de serie. El número de serie (**S**) es **opcional**.
 - **Si ya ha fallado:** fecha, código de alerta, orden de reparación o presupuesto de Tesla.
 
@@ -59,13 +57,13 @@ Probablemente sí, si tu coche cumple esto:
 
 ## Paso a paso
 
-### Paso 0 – Registra tu caso en la plataforma · *Recomendable*
+### Paso 0 – Registra tu caso en la plataforma
 
 <https://afectados-model-y.jotaelecd.workers.dev/?lang=es> (anónimo, 2 minutos). Cuantos más casos haya registrados, más peso tienen las cifras.
 
-### Paso 1 – Hoja de reclamación en el centro Tesla · **Imprescindible**
+### Paso 1 – Hoja de reclamación en el centro Tesla
 
-Sin este paso, Consumo no tramita tu reclamación.
+Deja por escrito tu reclamación a Tesla. Además, sirve como prueba de que reclamaste antes a la empresa, algo que muchos organismos de consumo piden.
 
 - Pide la **hoja oficial de reclamación** en tu centro de servicio Tesla (puedes aprovechar una cita).
 - Copia el texto de la plantilla 01 y **haz que te sellen tu copia** y la del organismo.
@@ -73,22 +71,22 @@ Sin este paso, Consumo no tramita tu reclamación.
 - A partir de la fecha del sello, Tesla tiene **1 mes** para contestar.
 - 📄 [Plantilla 01 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.docx) · [PDF](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.pdf)
 
-### Paso 2 – Carta certificada a Tesla Motors Netherlands · *Recomendable*
+### Paso 2 – Carta certificada a Tesla Motors Netherlands
 
 Tesla Motors Netherlands B.V. figura como **garante** en la garantía de vehículo nuevo de Tesla. La carta deja constancia de que avisaste también al responsable de la garantía.
 
-- Hazlo justo después del paso 1. Adjunta una copia de la hoja sellada.
+- Mejor justo después del paso 1, con una copia de la hoja sellada si la tienes.
 - Envíala **en inglés**, por **certificado internacional con aviso de recibo** (Correos), a: **Tesla Motors Netherlands B.V., Warranty Department, Burgemeester Stramanweg 122, 1101 EN Amsterdam, The Netherlands**.
 - Sigue la entrega en **postnl.nl** con el número de envío y el código postal **1101EN**, y guarda una captura cuando aparezca como entregada.
 - 📄 [Plantilla 02 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.docx) · [PDF](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.pdf)
 
-### Paso 3 – Reclamación ante Consumo · **Imprescindible**
+### Paso 3 – Reclamación ante Consumo
 
-Cuando pase **1 mes** desde la hoja sin respuesta, o si la respuesta no te convence:
+Puede llevar a una **mediación** con Tesla. Suele hacerse cuando Tesla no contesta en **1 mes** a tu reclamación o la respuesta no te convence. Los requisitos **varían según la comunidad**: muchos organismos piden haber reclamado antes a la empresa y poder demostrarlo (hoja sellada, email, burofax o carta certificada).
 
 - **Catalunya:** busca tu oficina y el formulario en <https://consum.gencat.cat/ca/consultes-i-reclamacions/reclamacio/> (con idCAT Mòbil, Cl@ve o certificado).
 - **Otras comunidades:** oficina de consumo de tu comunidad autónoma o la **OMIC** de tu ayuntamiento.
-- **Adjuntos imprescindibles:** la **hoja sellada** y la factura. **Útiles:** emails con Tesla, citas canceladas, la carta a Tesla Netherlands con su acuse y la foto de la etiqueta.
+- **Adjunta:** la prueba de que reclamaste antes a Tesla, la factura y lo que tengas: emails, citas canceladas, la carta a Tesla Netherlands con su acuse, la foto de la etiqueta.
 - 📄 [Plantilla 03 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.docx) · [PDF](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.pdf)
 
 Texto para el campo **"Qué solicitas"** si tu coche **aún no ha fallado** (cópialo con el botón de la derecha):
@@ -112,7 +110,7 @@ Solicito la reparación sin coste en un plazo razonable, un vehículo de sustitu
 Solicito la mediación y, si no hay acuerdo, el arbitraje de consumo.
 ```
 
-### Paso 4 – Aviso a la RDW (Países Bajos) · *Opcional, suma fuerza*
+### Paso 4 – Aviso a la RDW (Países Bajos)
 
 La **RDW** homologó el Model Y para toda la UE (la "e4" de la homologación). No resuelve casos individuales, pero puede pedir datos a Tesla y exigir medidas correctoras. Cuantos más avisos reciba, más probable es que actúe.
 
@@ -124,7 +122,7 @@ La **RDW** homologó el Model Y para toda la UE (la "e4" de la homologación). N
 Suspected series safety defect, EU WVTA e4*2018/858*00135 (Tesla Model Y RWD, Giga Berlin, BYD Blade structural battery P/N 1733002-D0-D): recurrent HV isolation faults BMS_a035/a059 (ES, TW, IL), risk of electric shock if monitoring fails and of being stranded. Spanish vehicle. Please forward to the Type Approval / market surveillance team. Full report attached.
 ```
 
-### Paso 5 – Comunicación al Ministerio de Industria · *Opcional, suma fuerza*
+### Paso 5 – Comunicación al Ministerio de Industria
 
 Es la autoridad española de **vigilancia del mercado de vehículos** y puede exigir una **llamada a revisión**. Igual que con la RDW, su fuerza está en el número de avisos.
 
@@ -146,13 +144,13 @@ Es la autoridad española de **vigilancia del mercado de vehículos** y puede ex
 
 La numeración de las plantillas coincide con la de los pasos.
 
-| Paso | Plantilla | Prioridad | Word | PDF |
-|---|---|---|---|---|
-| 1 | Hoja de reclamación (centro Tesla o burofax) | **Imprescindible** | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.pdf) |
-| 2 | Carta a Tesla Motors Netherlands (inglés) | Recomendable | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.pdf) |
-| 3 | Reclamación de consumo | **Imprescindible** | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.pdf) |
-| 4 | Aviso a la RDW (inglés) | Opcional | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_aviso_RDW_en.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_aviso_RDW_en.pdf) |
-| 5 | Comunicación al Ministerio de Industria | Opcional | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_comunicacion_ministerio_industria.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_comunicacion_ministerio_industria.pdf) |
+| Paso | Plantilla | Word | PDF |
+|---|---|---|---|
+| 1 | Hoja de reclamación (centro Tesla o burofax) | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.pdf) |
+| 2 | Carta a Tesla Motors Netherlands (inglés) | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_carta_Tesla_Netherlands_en.pdf) |
+| 3 | Reclamación de consumo | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_reclamacion_consumo.pdf) |
+| 4 | Aviso a la RDW (inglés) | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_aviso_RDW_en.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_aviso_RDW_en.pdf) |
+| 5 | Comunicación al Ministerio de Industria | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_comunicacion_ministerio_industria.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_comunicacion_ministerio_industria.pdf) |
 
 En las plantillas, todo lo que va **[ENTRE CORCHETES]** y en amarillo hay que sustituirlo por tus datos; lo marcado como *opcional* puedes borrarlo. Donde hay **OPCIÓN A / OPCIÓN B**, deja solo la que corresponda a tu caso.
 
@@ -160,7 +158,7 @@ En las plantillas, todo lo que va **[ENTRE CORCHETES]** y en amarillo hay que su
 
 ## Errores frecuentes
 
-- **Ir a Consumo sin la hoja sellada:** no la tramitan. Primero, el paso 1.
+- **Ir a Consumo sin haber reclamado antes a Tesla:** en muchas comunidades (como Catalunya) es requisito. Guarda la prueba: hoja sellada, email, burofax o carta certificada.
 - **Formulario de Catalunya – "Investigació i sanció dels fets": marca NO.** Si marcas Sí, se tramita como denuncia y no puedes pedir una solución para ti.
 - **Formulario de Catalunya – producto:** escribe "autom" en el campo de producto y elige la sugerencia "Vehicle/automòbil nou"; si no, el tema se borra.
 - **Formulario de la RDW para homologaciones:** solo acepta matrículas holandesas. Usa el formulario de contacto en inglés.
