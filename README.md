@@ -6,6 +6,8 @@ Guía paso a paso y textos modelo para propietarios de **Tesla Model Y de propul
 
 **Cuantos más reclamemos, más fuerza tendremos.** Un aviso aislado se puede ignorar; decenas de reclamaciones iguales, con facturas y números de pieza, obligan a las autoridades a pedir explicaciones a Tesla.
 
+> **¿Usas un asistente de IA?** Tienes un prompt preparado para que te guíe y te rellene toda la reclamación: [PROMPT_IA.md](PROMPT_IA.md).
+
 ---
 
 ## Índice
