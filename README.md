@@ -64,6 +64,15 @@ Es **obligatorio** antes de acudir a Consumo.
 - Si no te la dan, envía el mismo texto por **burofax con acuse de recibo** a Tesla Spain, S.L.U.
 - 📄 [Descargar plantilla 01 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.docx) · [PDF](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/01_hoja_reclamacion_tesla.pdf)
 
+### Paso 1b – Carta certificada a Tesla Motors Netherlands B.V. (recomendado)
+
+Tesla Motors Netherlands B.V. es quien figura como **garante** en la garantía de vehículo nuevo de Tesla. Una carta a su departamento de garantías deja constancia de que avisaste también al responsable de la garantía, dentro de plazo.
+
+- Envíala **en inglés**, por **certificado internacional con aviso de recibo** (Correos), a: **Tesla Motors Netherlands B.V., Warranty Department, Burgemeester Stramanweg 122, 1101 EN Amsterdam, The Netherlands**.
+- Adjunta una copia de la hoja de reclamación sellada (y del burofax, si lo enviaste).
+- La entrega se puede seguir en **postnl.nl** con el número de envío y el código postal **1101EN**. Guarda una captura cuando aparezca como entregada.
+- 📄 [Descargar plantilla 05 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_carta_Tesla_Netherlands_en.docx) · [PDF](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_carta_Tesla_Netherlands_en.pdf)
+
 ### Paso 2 – Espera un mes
 
 Tesla tiene **1 mes** para contestar. Guarda todo: emails, citas canceladas, capturas de la app.
@@ -74,7 +83,7 @@ Si no contestan o la respuesta no te convence:
 
 - **Catalunya:** busca tu oficina y el formulario en <https://consum.gencat.cat/ca/consultes-i-reclamacions/reclamacio/> (con idCAT Mòbil, Cl@ve o certificado).
 - **Otras comunidades:** oficina de consumo de tu comunidad autónoma o la **OMIC** de tu ayuntamiento.
-- Adjunta la **hoja sellada** (sin ella no la tramitan), la factura, los emails y la foto de la etiqueta.
+- Adjunta la **hoja sellada** (sin ella no la tramitan), la factura, los emails, la carta a Tesla Netherlands con su acuse y la foto de la etiqueta.
 - 📄 [Descargar plantilla 02 (Word)](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_reclamacion_consumo.docx) · [PDF](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_reclamacion_consumo.pdf)
 
 Texto para el campo **"Qué solicitas"** si tu coche **aún no ha fallado** (cópialo con el botón de la derecha):
@@ -135,6 +144,7 @@ Es la autoridad española de **vigilancia del mercado de vehículos** y puede ex
 | 02 Reclamación de consumo | Agència Catalana del Consum / oficina de consumo | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_reclamacion_consumo.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/02_reclamacion_consumo.pdf) |
 | 03 Aviso a la RDW (inglés) | Autoridad de homologación (Países Bajos) | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_aviso_RDW_en.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/03_aviso_RDW_en.pdf) |
 | 04 Comunicación al Ministerio | Vigilancia del mercado (España) | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_comunicacion_ministerio_industria.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/04_comunicacion_ministerio_industria.pdf) |
+| 05 Carta a Tesla Netherlands (inglés) | Garante de la garantía de Tesla en Europa | [.docx](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_carta_Tesla_Netherlands_en.docx) | [.pdf](https://github.com/marceljanerfont/tesla-bladerunner-gate/raw/main/plantillas/05_carta_Tesla_Netherlands_en.pdf) |
 
 En las plantillas, todo lo que va **[ENTRE CORCHETES]** y en amarillo hay que sustituirlo por tus datos. Donde hay **OPCIÓN A / OPCIÓN B**, deja solo la que corresponda a tu caso.
 
