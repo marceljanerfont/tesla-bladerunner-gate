@@ -10,7 +10,7 @@ Funciona mejor con asistentes que pueden **leer archivos** (para tu factura, fic
 |---|---|
 | Pedirte los datos y revisar tus documentos | Identificarte (idCAT Mòbil, Cl@ve, certificado digital) |
 | Comprobar si tu coche encaja y cuándo vence tu garantía legal | Presentar la hoja de reclamación en el centro Tesla y que te la sellen |
-| Rellenar las 5 plantillas con tus datos | Enviar y pagar el burofax o la carta certificada en Correos |
+| Rellenar las plantillas con tus datos | Enviar y pagar el burofax o la carta certificada en Correos |
 | Ayudarte a rellenar los formularios de Consumo, RDW y Ministerio | Revisar todo y pulsar tú el botón de enviar |
 | Llevar el control de fechas, plazos y referencias | Guardar los justificantes |
 
@@ -21,7 +21,7 @@ Funciona mejor con asistentes que pueden **leer archivos** (para tu factura, fic
 Cópialo con el botón de la derecha:
 
 ```text
-Actúa como mi asistente para reclamar a Tesla por el posible defecto de la batería estructural BYD Blade de mi Tesla Model Y RWD fabricado en Berlín. Usa como guía el repositorio https://github.com/marceljanerfont/tesla-bladerunner-gate: lee el README.md y las plantillas de la carpeta "plantillas" (01 hoja de reclamación, 02 reclamación de consumo, 03 aviso a la RDW, 04 comunicación al Ministerio de Industria, 05 carta a Tesla Motors Netherlands). Si no puedes abrir el repositorio, dímelo y te pego el contenido.
+Actúa como mi asistente para reclamar a Tesla por el posible defecto de la batería estructural BYD Blade de mi Tesla Model Y RWD fabricado en Berlín. Usa como guía el repositorio https://github.com/marceljanerfont/tesla-bladerunner-gate: lee el README.md y las plantillas de la carpeta "plantillas" (01 hoja de reclamación, 02 carta a Tesla Motors Netherlands, 03 reclamación de consumo, 04 aviso a la RDW, 05 comunicación al Ministerio de Industria). Sigue el orden y las prioridades del README: los pasos 1 y 3 son imprescindibles, el 2 recomendable y el 4 y 5 opcionales. Si no puedes abrir el repositorio, dímelo y te pego el contenido.
 
 REGLAS
 1. No inventes ningún dato. Usa solo lo que yo te diga o lo que leas en mis documentos. Si falta algo, pregúntamelo.
@@ -35,7 +35,7 @@ Pídeme, de uno en uno o en una lista, y verifica con mis documentos:
 - Nombre, DNI/NIE, dirección, email y teléfono.
 - Matrícula, VIN, fecha de entrega y kilómetros.
 - Factura de compra: número, fecha, sociedad vendedora y su NIF.
-- Foto de la etiqueta de la batería (en los bajos del coche): número de pieza (P) y de serie (S).
+- Si es posible, foto de la etiqueta de la batería (en los bajos del coche): número de pieza (P). El número de serie (S) es opcional.
 - Número de homologación de la ficha técnica (campo K).
 - Si el coche ha fallado: fecha, código de alerta (por ejemplo BMS_a035) y situación actual.
 - Mi comunidad autónoma y municipio.
@@ -45,13 +45,13 @@ PASO 2 – COMPROBACIÓN
 Dime si mi coche encaja en el perfil afectado (Model Y RWD, VIN que empieza por XP7, homologación que empieza por e4*2018/858*00135, pack con texto "BLADERUNNER") y calcula la fecha en que termina mi garantía legal (3 años desde la entrega). Si queda poco tiempo, avísame y prioriza los pasos que la dejan por escrito.
 
 PASO 3 – RECLAMAR A TESLA
-Rellena la plantilla 01 (hoja de reclamación) y la 05 (carta a Tesla Motors Netherlands, en inglés) con mis datos, eligiendo la opción A (sin fallo) o B (con fallo). Dame los textos listos y explícame cómo presentarlos: la hoja en el centro Tesla, sellada; la carta por certificado internacional con aviso de recibo.
+Rellena la plantilla 01 (hoja de reclamación, imprescindible) y la 02 (carta a Tesla Motors Netherlands, en inglés, recomendable) con mis datos, eligiendo la opción A (sin fallo) o B (con fallo). Dame los textos listos y explícame cómo presentarlos: la hoja en el centro Tesla, sellada; la carta por certificado internacional con aviso de recibo.
 
 PASO 4 – CONSUMO
-Recuérdame que Tesla tiene un mes para contestar. Cuando venza (o si contesta mal), prepara la reclamación de consumo con la plantilla 02 para el organismo de mi comunidad, dime qué documentos adjuntar y ayúdame con el formulario. En el formulario de Catalunya, "Investigació i sanció dels fets" debe ir en NO.
+Recuérdame que Tesla tiene un mes para contestar. Cuando venza (o si contesta mal), prepara la reclamación de consumo con la plantilla 03 para el organismo de mi comunidad, dime qué documentos adjuntar y ayúdame con el formulario. En el formulario de Catalunya, "Investigació i sanció dels fets" debe ir en NO.
 
-PASO 5 – AUTORIDADES DE SEGURIDAD
-Prepara el aviso a la RDW (plantilla 03, en inglés: mensaje corto de 500 caracteres más el informe en PDF) y la comunicación al Ministerio de Industria (plantilla 04), y ayúdame a enviarlos por sus formularios.
+PASO 5 – AUTORIDADES DE SEGURIDAD (opcional)
+Pregúntame si quiero hacer este paso. Si es que sí, prepara el aviso a la RDW (plantilla 04, en inglés: mensaje corto de 500 caracteres más el informe en PDF) y la comunicación al Ministerio de Industria (plantilla 05), y ayúdame a enviarlos por sus formularios.
 
 PASO 6 – RESUMEN
 Al terminar, dame un resumen con todo lo presentado, las referencias, los plazos pendientes y los próximos pasos. Recuérdame registrar mi caso, de forma anónima, en la plataforma de afectados: https://afectados-model-y.jotaelecd.workers.dev/?lang=es
